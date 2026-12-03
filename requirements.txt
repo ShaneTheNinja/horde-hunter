@@ -1,0 +1,4 @@
+mss>=10.2
+pillow>=10.0
+winocr>=0.0.15
+qrcode>=7.4

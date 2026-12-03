@@ -1,0 +1,18 @@
+{
+  "battlenet_path": "C:\\Program Files (x86)\\Battle.net\\Battle.net.exe",
+  "launch_code": "WoWF",
+  "wow_exe_suffix": "\\_forever_\\wow.exe",
+  "ruleset": "PvP",
+  "attempt_interval_seconds": [45, 75],
+  "throttle_backoff_seconds": [300, 600],
+  "restart_every_minutes": 15,
+  "stuck_timeout_seconds": 180,
+  "launch_timeout_seconds": 150,
+  "alarm_seconds": 60,
+  "notify": {
+    "ntfy_topic": "",
+    "ntfy_log_topic": "",
+    "log_digest_minutes": 10,
+    "discord_webhook": ""
+  }
+}

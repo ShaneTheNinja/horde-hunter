@@ -1,0 +1,11 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Your own settings: config.json holds your private alert topics (Setup.cmd creates it)
+config.json
+phone-*-qr.png
+
+# Run output
+logs/
+screenshots/
